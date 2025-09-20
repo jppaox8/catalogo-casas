@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inmobiliaria</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="top-nav">
+        <ul class="nav-options">
+          <li><a href="#">Comprar</a></li>
+          <li><a href="#">Alquilar</a></li>
+        </ul>
+      </nav>
+      <div id="menu-icon" class="menu-icon">☰</div>
+      <h1>Catálogo de Propiedades</h1>
+      <nav id="menu" class="hidden">
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Propiedades</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div class="movie-grid"></div>
+    </main>
+    <div id="apartmentModal" class="modal hidden">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div class="modal-body">
+          <div class="modal-image">
+            <img id="modalImage" src="" alt="" />
+          </div>
+          <div class="modal-details">
+            <h2 id="modalTitle"></h2>
+            <div class="modal-info">
+              <p><strong>Ciudad:</strong> <span id="modalYear"></span></p>
+              <p><strong>Área:</strong> <span id="modalDuration"></span></p>
+              <p><strong>Categoría:</strong> <span id="modalGenre"></span></p>
+              <p>
+                <strong>Habitaciones y Baños:</strong>
+                <span id="modalDirector"></span>
+              </p>
+              <p>
+                <strong>Precio Actual:</strong> <span id="modalRating"></span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="apartment.js"></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "ciudad": "Lima",
+    "nombre": "Cond Laderas",
+    "categoria": "Apartamento",
+    "precio_actual": 2600000,
+    "area": "96m²",
+    "habitaciones": 3,
+    "baños": 3,
+    "parqueaderos": 1,
+    "imagen": "imagenes/foto1.jpg",
+    "latitud": 10.9639,
+    "longitud": -74.7964
+  },
+  {
+    "id": 2,
+    "ciudad": "Lima",
+    "nombre": "LAS LOMAS DE LA MOLINA VIEJA",
+    "categoria": "Departamento",
+    "precio_actual": 3600000,
+    "area": "185m²",
+    "habitaciones": 4,
+    "baños": 5,
+    "parqueaderos": 1,
+    "imagen": "imagenes/foto2.webp",
+    "latitud": 4.711,
+    "longitud": -74.0721
+  },
+  {
+    "id": 3,
+    "ciudad": "Lima",
+    "nombre": "La Molina",
+    "categoria": "Apartamento",
+    "precio_actual": 5235000,
+    "area": "162m²",
+    "habitaciones": 3,
+    "baños": 3,
+    "parqueaderos": 2,
+    "imagen": "imagenes/foto3.jpg",
+    "latitud": 3.263,
+    "longitud": -76.5377
+  },
+  {
+    "id": 4,
+    "ciudad": "Lima",
+    "nombre": "La Molina",
+    "categoria": "Departamento",
+    "precio_actual": 2200000,
+    "area": "70m²",
+    "habitaciones": 2,
+    "baños": 1,
+    "parqueaderos": 1,
+    "imagen": "imagenes/foto4.webp",
+    "latitud": 6.1532,
+    "longitud": -75.374
+  }
+]
